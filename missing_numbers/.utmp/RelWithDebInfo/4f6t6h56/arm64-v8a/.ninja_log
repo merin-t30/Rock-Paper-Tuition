@@ -1,0 +1,23 @@
+# ninja log v5
+134	870	7977607413619668	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	f53bdf344875f632
+872	1397	7977607418833469	D:/merin/missing_numbers/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4f6t6h56/obj/arm64-v8a/libswappywrapper.so	f763b006b04abe5b
+65	3893	7977607443622308	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	ab20412cc94897c6
+78	3911	7977607443744565	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	2fc796f39383c5f1
+45	3968	7977607444401539	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	150856310f8d9ce3
+120	3982	7977607444623560	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	445ffe8bdfeda02f
+1	4131	7977607446157228	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	32725940382d2608
+105	4699	7977607451724458	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	4f4f76a9a0f884db
+91	4823	7977607452884493	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	beff3df23f807ca9
+54	5125	7977607455655118	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	92231da9923b460f
+5127	5448	7977607459277334	D:/merin/missing_numbers/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4f6t6h56/obj/arm64-v8a/libgame.so	9df137277fa0c892
+235	1004	7977673116861371	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	f53bdf344875f632
+1006	1412	7977673120114264	D:/merin/missing_numbers/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4f6t6h56/obj/arm64-v8a/libswappywrapper.so	f763b006b04abe5b
+18	6031	7977673166803193	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	150856310f8d9ce3
+122	6069	7977673166701405	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	2fc796f39383c5f1
+157	6075	7977673166660415	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	ab20412cc94897c6
+219	6137	7977673167397198	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	445ffe8bdfeda02f
+100	6450	7977673170945595	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	32725940382d2608
+180	7317	7977673179258109	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	beff3df23f807ca9
+202	8158	7977673188091004	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	4f4f76a9a0f884db
+78	8258	7977673188963688	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	92231da9923b460f
+8259	8857	7977673194848269	D:/merin/missing_numbers/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4f6t6h56/obj/arm64-v8a/libgame.so	9df137277fa0c892

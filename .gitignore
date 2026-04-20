@@ -1,0 +1,67 @@
+# =========================
+# Unity Project .gitignore
+# For: Grouping Objects
+# =========================
+
+# ---------- Unity Generated ----------
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# ---------- Visual Studio / Rider ----------
+.vs/
+.vscode/
+.idea/
+
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ---------- Unity Cache ----------
+MemoryCaptures/
+Recordings/
+
+# ---------- OS Files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Android Builds ----------
+*.apk
+*.aab
+*.keystore
+
+# ---------- Crash / Logs ----------
+*.log
+
+# ---------- Auto Save / Backup ----------
+*.bak
+*.backup
+*.old
+
+# ---------- Ignore Your Current File ----------
+.vsconfig
+
+# ---------- Keep Important Unity Folders ----------
+!Assets/
+!Packages/
+!ProjectSettings/
+
+# ---------- Optional: Ignore Large Media Temp ----------
+*.mp4
+*.mov
